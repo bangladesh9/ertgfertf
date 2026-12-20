@@ -7,8 +7,9 @@
   <meta name="description" content="ফ্রি এমবি ২০২৭ উপলক্ষে ২০ জিবি ইন্টারনেট অফার ক্যাম্পেইন। বিস্তারিত দেখতে লিংকে ক্লিক করুন।" />
 
   <!-- সোশ্যাল মিডিয়া শেয়ার প্রিভিউ (Open Graph Meta Tags) -->
-  <!-- এর মাধ্যমে Messenger, Facebook ও WhatsApp-এ ব্যানার, শিরোনাম ও বিবরণ একসাথে দেখাবে -->
+  <!-- অন্য রিপোজিটরিতে আপলোড করলে og:url-এ সেই লিংকটি বসিয়ে দেবেন -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bangladesh9.github.io/ertgfertf/" />
   <meta property="og:locale" content="bn_BD" />
   <meta property="og:site_name" content="২০ জিবি ফ্রি এমবি অফার ২০২৭" />
   <meta property="og:title" content="২০ জিবি ফ্রি এমবি অফার ২০২৭ — বিস্তারিত দেখতে ক্লিক করুন" />
@@ -46,11 +47,7 @@
       --border: #e2e8f0;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Hind Siliguri', sans-serif;
@@ -111,36 +108,14 @@
       margin-bottom: 10px;
     }
 
-    .hero-banner h1 {
-      font-size: 27px;
-      font-weight: 700;
-      line-height: 1.25;
-      margin-bottom: 6px;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-    }
+    .hero-banner h1 { font-size: 27px; font-weight: 700; line-height: 1.25; margin-bottom: 6px; }
+    .hero-banner p { font-size: 14px; color: #ccfbf1; }
 
-    .hero-banner p {
-      font-size: 14px;
-      color: #ccfbf1;
-    }
+    .card-body { padding: 20px; }
+    .step-section { display: none; animation: fadeIn 0.35s ease; }
+    .step-section.active { display: block; }
 
-    .card-body {
-      padding: 20px;
-    }
-
-    .step-section {
-      display: none;
-      animation: fadeIn 0.35s ease;
-    }
-
-    .step-section.active {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
     .top-nav-row {
       display: flex;
@@ -162,23 +137,12 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: background 0.2s;
     }
 
-    .btn-back:hover {
-      background: #e2e8f0;
-    }
+    .btn-back:hover { background: #e2e8f0; }
+    .step-indicator { font-size: 12px; font-weight: 600; color: var(--text-muted); }
 
-    .step-indicator {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
-
-    .question-box {
-      text-align: center;
-      padding: 8px 0 4px;
-    }
+    .question-box { text-align: center; padding: 8px 0 4px; }
 
     .icon-circle {
       width: 72px;
@@ -193,19 +157,8 @@
       font-size: 34px;
     }
 
-    .question-title {
-      font-size: 22px;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--text-main);
-    }
-
-    .question-sub {
-      font-size: 14px;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-      line-height: 1.5;
-    }
+    .question-title { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+    .question-sub { font-size: 14px; color: var(--text-muted); margin-bottom: 20px; line-height: 1.5; }
 
     .btn {
       width: 100%;
@@ -228,40 +181,18 @@
       color: #ffffff;
       box-shadow: 0 6px 16px rgba(15, 118, 110, 0.28);
     }
-
-    .btn-primary:hover {
-      background: var(--primary-dark);
-      transform: translateY(-1px);
-    }
+    .btn-primary:hover { background: var(--primary-dark); }
 
     .btn-accent {
       background: var(--accent);
       color: #ffffff;
       box-shadow: 0 6px 16px rgba(245, 158, 11, 0.3);
     }
+    .btn-accent:hover { background: var(--accent-hover); }
 
-    .btn-accent:hover {
-      background: var(--accent-hover);
-    }
-
-    .form-group {
-      margin-bottom: 16px;
-      text-align: left;
-    }
-
-    .form-label {
-      display: block;
-      font-size: 15px;
-      font-weight: 600;
-      margin-bottom: 8px;
-      color: var(--text-main);
-    }
-
-    .input-wrapper {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
+    .form-group { margin-bottom: 16px; text-align: left; }
+    .form-label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+    .input-wrapper { position: relative; display: flex; align-items: center; }
 
     .country-code {
       position: absolute;
@@ -282,24 +213,10 @@
       font-size: 16px;
       font-weight: 600;
       outline: none;
-      transition: border-color 0.2s;
-      letter-spacing: 0.5px;
     }
-
-    .form-input:focus {
-      border-color: var(--primary);
-    }
-
-    .form-input.invalid {
-      border-color: var(--danger);
-    }
-
-    .error-text {
-      color: var(--danger);
-      font-size: 13px;
-      margin-top: 6px;
-      display: none;
-    }
+    .form-input:focus { border-color: var(--primary); }
+    .form-input.invalid { border-color: var(--danger); }
+    .error-text { color: var(--danger); font-size: 13px; margin-top: 6px; display: none; }
 
     .user-info-bar {
       background: #f8fafc;
@@ -339,30 +256,10 @@
       font-size: 14px;
     }
 
-    .progress-track {
-      width: 100%;
-      height: 14px;
-      background: #cbd5e1;
-      border-radius: 999px;
-      overflow: hidden;
-    }
+    .progress-track { width: 100%; height: 14px; background: #cbd5e1; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #14b8a6, #0f766e); border-radius: 999px; transition: width 0.5s ease; }
+    .progress-note { font-size: 13px; color: var(--text-muted); margin-top: 8px; line-height: 1.4; }
 
-    .progress-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, #14b8a6, #0f766e);
-      border-radius: 999px;
-      transition: width 0.5s ease;
-    }
-
-    .progress-note {
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-top: 8px;
-      line-height: 1.4;
-    }
-
-    /* সোশ্যাল শেয়ার প্রিভিউ কার্ড */
     .link-preview-card {
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -372,48 +269,14 @@
       box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
     }
 
-    .preview-image {
-      width: 100%;
-      max-height: 200px;
-      object-fit: cover;
-      display: block;
-      background: #e2e8f0;
-    }
+    .preview-image { width: 100%; max-height: 200px; object-fit: cover; display: block; background: #e2e8f0; }
+    .preview-meta { padding: 10px 12px; border-top: 1px solid var(--border); }
+    .preview-domain { font-size: 11px; color: var(--text-muted); text-transform: uppercase; }
+    .preview-title { font-size: 14px; font-weight: 700; margin: 2px 0; }
+    .preview-desc { font-size: 12px; color: var(--text-muted); line-height: 1.4; }
 
-    .preview-meta {
-      padding: 10px 12px;
-      border-top: 1px solid var(--border);
-    }
-
-    .preview-domain {
-      font-size: 11px;
-      color: var(--text-muted);
-      text-transform: uppercase;
-    }
-
-    .preview-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text-main);
-      margin: 2px 0;
-    }
-
-    .preview-desc {
-      font-size: 12px;
-      color: var(--text-muted);
-      line-height: 1.4;
-    }
-
-    .share-box {
-      margin-bottom: 14px;
-    }
-
-    .share-link-row {
-      display: flex;
-      gap: 8px;
-      margin-top: 6px;
-    }
-
+    .share-box { margin-bottom: 14px; }
+    .share-link-row { display: flex; gap: 8px; margin-top: 6px; }
     .share-link-input {
       flex: 1;
       padding: 10px 12px;
@@ -421,22 +284,11 @@
       border-radius: 10px;
       background: #f8fafc;
       font-size: 13px;
-      color: var(--text-main);
       outline: none;
     }
 
-    .btn-copy {
-      width: auto;
-      padding: 10px 14px;
-      font-size: 14px;
-      border-radius: 10px;
-      background: #1e293b;
-      color: #ffffff;
-    }
-
-    .btn-copy:hover {
-      background: #0f172a;
-    }
+    .btn-copy { width: auto; padding: 10px 14px; font-size: 14px; border-radius: 10px; background: #1e293b; color: #ffffff; }
+    .btn-copy:hover { background: #0f172a; }
 
     .btn-messenger {
       background: linear-gradient(135deg, #0084ff 0%, #a033ff 65%, #ff5280 100%);
@@ -447,43 +299,11 @@
       box-shadow: 0 6px 16px rgba(0, 132, 255, 0.28);
     }
 
-    .btn-messenger:hover {
-      filter: brightness(1.06);
-    }
+    .social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .btn-whatsapp { background: #25d366; color: #ffffff; font-size: 15px; padding: 12px; }
+    .btn-facebook { background: #1877f2; color: #ffffff; font-size: 15px; padding: 12px; }
 
-    .social-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .btn-whatsapp {
-      background: #25d366;
-      color: #ffffff;
-      font-size: 15px;
-      padding: 12px;
-    }
-
-    .btn-whatsapp:hover {
-      background: #1ebe5d;
-    }
-
-    .btn-facebook {
-      background: #1877f2;
-      color: #ffffff;
-      font-size: 15px;
-      padding: 12px;
-    }
-
-    .btn-facebook:hover {
-      background: #1464d0;
-    }
-
-    .claim-box {
-      text-align: center;
-      padding: 10px 0;
-    }
-
+    .claim-box { text-align: center; padding: 10px 0; }
     .claim-success-msg {
       display: none;
       margin-top: 16px;
@@ -507,11 +327,7 @@
       padding: 16px;
       z-index: 9999;
     }
-
-    .modal-overlay.show {
-      display: flex;
-      animation: fadeIn 0.25s ease;
-    }
+    .modal-overlay.show { display: flex; animation: fadeIn 0.25s ease; }
 
     .modal-card {
       width: 100%;
@@ -521,7 +337,6 @@
       padding: 24px 20px;
       text-align: center;
       box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
-      position: relative;
     }
 
     .spinner {
@@ -533,23 +348,10 @@
       margin: 0 auto 14px;
       animation: spin 0.9s linear infinite;
     }
+    @keyframes spin { to { transform: rotate(360deg); } }
 
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    .modal-title {
-      font-size: 19px;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 6px;
-    }
-
-    .modal-subtitle {
-      font-size: 14px;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
+    .modal-title { font-size: 19px; font-weight: 700; margin-bottom: 6px; }
+    .modal-subtitle { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
 
     .ad-slot-box {
       background: #f8fafc;
@@ -577,21 +379,8 @@
       margin-bottom: 12px;
     }
 
-    .btn-close-ad {
-      background: #e2e8f0;
-      color: #475569;
-      cursor: not-allowed;
-    }
-
-    .btn-close-ad.ready {
-      background: var(--danger);
-      color: #ffffff;
-      cursor: pointer;
-    }
-
-    .btn-close-ad.ready:hover {
-      background: #dc2626;
-    }
+    .btn-close-ad { background: #e2e8f0; color: #475569; cursor: not-allowed; }
+    .btn-close-ad.ready { background: var(--danger); color: #ffffff; cursor: pointer; }
 
     .text-link-btn {
       background: none;
@@ -636,17 +425,12 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
-
-    .toast.show {
-      transform: translateX(-50%) translateY(0);
-      opacity: 1;
-    }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
   </style>
 </head>
 <body>
 
   <div class="app-wrapper">
-    <!-- টপ ব্যানার -->
     <header class="hero-banner">
       <span class="badge-pill">স্পেশাল ইন্টারনেট ক্যাম্পেইন ২০২৭</span>
       <h1>২০ জিবি ফ্রি এমবি অফার</h1>
@@ -654,7 +438,6 @@
     </header>
 
     <main class="card-body">
-      <!-- ধাপ ১: ওয়েলকাম / হোম স্ক্রিন -->
       <section id="step-welcome" class="step-section active">
         <div class="question-box">
           <div class="icon-circle">🎁</div>
@@ -672,7 +455,6 @@
         </div>
       </section>
 
-      <!-- ধাপ ২: ফোন নাম্বার সাবমিট -->
       <section id="step-phone" class="step-section">
         <div class="top-nav-row">
           <button id="btn-back-to-welcome" class="btn-back" type="button">← পিছনে যান</button>
@@ -690,15 +472,7 @@
               <label for="phone-input" class="form-label">মোবাইল নাম্বার (১১ ডিজিট)</label>
               <div class="input-wrapper">
                 <span class="country-code">+88</span>
-                <input
-                  type="tel"
-                  id="phone-input"
-                  class="form-input"
-                  placeholder="017XXXXXXXX"
-                  maxlength="11"
-                  inputmode="numeric"
-                  required
-                />
+                <input type="tel" id="phone-input" class="form-input" placeholder="017XXXXXXXX" maxlength="11" inputmode="numeric" required />
               </div>
               <div id="phone-error" class="error-text">
                 অনুগ্রহ করে সঠিক ১১ ডিজিটের বাংলাদেশি মোবাইল নাম্বার দিন (যেমন: 017XXXXXXXX)।
@@ -710,7 +484,6 @@
         </div>
       </section>
 
-      <!-- ধাপ ৩/৪: রেফারেল কাউন্টার, ছবিসহ লিংক প্রিভিউ ও শেয়ার স্ক্রিন -->
       <section id="step-referral" class="step-section">
         <div class="top-nav-row">
           <button id="btn-back-to-phone" class="btn-back" type="button">← পিছনে যান</button>
@@ -735,13 +508,8 @@
           </p>
         </div>
 
-        <!-- শেয়ার প্রিভিউ কার্ড (ব্যানার + শিরোনাম + বিবরণ) -->
         <div class="link-preview-card">
-          <img
-            src="https://i.postimg.cc/htMmPdFZ/file-00000000c2f48243a255e3c1cab47608.png"
-            alt="২০ জিবি ফ্রি এমবি অফার ২০২৭ ব্যানার"
-            class="preview-image"
-          />
+          <img src="https://i.postimg.cc/htMmPdFZ/file-00000000c2f48243a255e3c1cab47608.png" alt="২০ জিবি ফ্রি এমবি অফার ২০২৭ ব্যানার" class="preview-image" />
           <div class="preview-meta">
             <div class="preview-domain" id="preview-domain">সোশ্যাল শেয়ার প্রিভিউ</div>
             <div class="preview-title">২০ জিবি ফ্রি এমবি অফার ২০২৭ — বিস্তারিত দেখতে ক্লিক করুন</div>
@@ -773,7 +541,6 @@
         </div>
       </section>
 
-      <!-- ধাপ ৫: ২০/২০ পূর্ণ হলে ক্লেইম স্ক্রিন -->
       <section id="step-claim" class="step-section">
         <div class="top-nav-row">
           <button id="btn-back-from-claim" class="btn-back" type="button">← পিছনে যান</button>
@@ -800,13 +567,11 @@
       </section>
     </main>
 
-    <!-- ডিসক্লেইমার -->
     <footer class="disclaimer-footer">
       <strong>ডিসক্লেইমার:</strong> এটি একটি UI/রেফারেল ফ্লো প্রোটোটাইপ ডেমো। ভিন্ন ভিন্ন ডিভাইসে আসল রেফারেল কাউন্ট সিঙ্ক করতে ব্যাকএন্ড সার্ভার প্রয়োজন।
     </footer>
   </div>
 
-  <!-- ইন্টারস্টিশিয়াল অ্যাড পপআপ মডাল -->
   <div id="ad-modal" class="modal-overlay" role="dialog" aria-modal="true">
     <div class="modal-card">
       <div class="spinner"></div>
@@ -819,12 +584,10 @@
       </div>
 
       <div id="ad-timer-badge" class="timer-badge">অপেক্ষা করুন: ৫ সেকেন্ড</div>
-
       <button id="btn-close-ad" class="btn btn-close-ad" disabled>অ্যাড কাটুন (৫)</button>
     </div>
   </div>
 
-  <!-- টোস্ট নোটিফিকেশন -->
   <div id="toast" class="toast"></div>
 
   <script>
@@ -903,24 +666,16 @@
       }
 
       function getRefCounts() {
-        try {
-          return JSON.parse(localStorage.getItem(STORAGE_KEYS.REF_COUNTS)) || {};
-        } catch (e) {
-          return {};
-        }
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEYS.REF_COUNTS)) || {}; }
+        catch (e) { return {}; }
       }
 
       function saveRefCounts(counts) {
-        try {
-          localStorage.setItem(STORAGE_KEYS.REF_COUNTS, JSON.stringify(counts));
-        } catch (e) {
-          console.error('localStorage error:', e);
-        }
+        try { localStorage.setItem(STORAGE_KEYS.REF_COUNTS, JSON.stringify(counts)); }
+        catch (e) { console.error('localStorage error:', e); }
       }
 
-      function generateRefId(phone) {
-        return 'MB' + phone.slice(-8);
-      }
+      function generateRefId(phone) { return 'MB' + phone.slice(-8); }
 
       function buildShareLink(refId) {
         const baseUrl = window.location.href.split('?')[0];
@@ -931,8 +686,7 @@
         let cleaned = rawInput.replace(/[\s\-]/g, '');
         if (cleaned.startsWith('+88')) cleaned = cleaned.slice(3);
         else if (cleaned.startsWith('88')) cleaned = cleaned.slice(2);
-        const bdRegex = /^01[3-9]\d{8}$/;
-        return bdRegex.test(cleaned) ? cleaned : null;
+        return /^01[3-9]\d{8}$/.test(cleaned) ? cleaned : null;
       }
 
       async function copyTextSafe(text) {
@@ -1041,9 +795,7 @@
         setTimeout(() => phoneInput.focus(), 100);
       });
 
-      btnGoDashboard.addEventListener('click', () => {
-        renderUserProgress();
-      });
+      btnGoDashboard.addEventListener('click', () => renderUserProgress());
 
       btnBackToWelcome.addEventListener('click', () => {
         if (localStorage.getItem(STORAGE_KEYS.USER_ID)) {
@@ -1058,9 +810,7 @@
         showStep('phone');
       });
 
-      btnBackFromClaim.addEventListener('click', () => {
-        renderUserProgress(true);
-      });
+      btnBackFromClaim.addEventListener('click', () => renderUserProgress(true));
 
       phoneInput.addEventListener('input', () => {
         phoneInput.classList.remove('invalid');
@@ -1100,7 +850,7 @@
 
       btnCopy.addEventListener('click', async () => {
         const ok = await copyTextSafe(shareLinkInput.value);
-        showToast(ok ? 'রেফারেল লিংক কপি হয়েছে!' : 'লিংক কপি করা যায়নি, ম্যানুয়ালি কপি করুন');
+        showToast(ok ? 'লিংক কপি হয়েছে! চ্যাটে পেস্ট করে ১-২ সেকেন্ড পর সেন্ড করুন' : 'লিংক কপি করা যায়নি');
       });
 
       btnMessenger.addEventListener('click', async () => {
@@ -1133,7 +883,7 @@
           }).catch(() => {});
         } else {
           await copyTextSafe(link);
-          showToast('লিংক কপি হয়েছে! Messenger-এ গিয়ে বন্ধুদের পেস্ট করে পাঠান');
+          showToast('লিংক কপি হয়েছে! Messenger-এ পেস্ট করে ১-২ সেকেন্ড পর পাঠান');
         }
       });
 
